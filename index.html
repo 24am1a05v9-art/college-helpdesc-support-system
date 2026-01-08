@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SVR Engineering College - Helpdesk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SVR Engineering College</h1>
+    <p>Online Helpdesk Support System</p>
+</header>
+
+<section class="container">
+    <h2>Submit a Complaint</h2>
+
+    <form id="helpdeskForm">
+        <label>Student Name</label>
+        <input type="text" id="name" required>
+
+        <label>Roll Number</label>
+        <input type="text" id="roll" required>
+
+        <label>Department</label>
+        <select id="department" required>
+            <option value="">Select Department</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>MECH</option>
+            <option>CIVIL</option>
+        </select>
+
+        <label>Issue Type</label>
+        <select id="issue" required>
+            <option value="">Select Issue</option>
+            <option>Academic</option>
+            <option>Examination</option>
+            <option>Hostel</option>
+            <option>Transport</option>
+            <option>IT Support</option>
+        </select>
+
+        <label>Description</label>
+        <textarea id="description" required></textarea>
+
+        <button type="submit">Submit Ticket</button>
+    </form>
+</section>
+
+<section class="container">
+    <h2>Submitted Tickets</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll No</th>
+                <th>Department</th>
+                <th>Issue</th>
+                <th>Description</th>
+            </tr>
+        </thead>
+        <tbody id="ticketList"></tbody>
+    </table>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
